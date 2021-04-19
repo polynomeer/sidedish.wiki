@@ -10,10 +10,9 @@
 
 ## Branch Convention
 
-`{developer type}/{branch header}/{issue number}/{short description}`
+`{branch header}/{issue number}/{short description}`
 
-- example : `be/feature/1/card`
-- example : `ios/feature/2/card`
+- example : `feature/1/card`
 
 ## Commit Convention
 
