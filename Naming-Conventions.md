@@ -2,15 +2,18 @@
 
 ## Issue Convention
 
-`[BE|FE] {요구사항 제목 or 구현할 기능의 제목}`
+`[BE|iOS] {요구사항 제목 or 구현할 기능의 제목}`
 
 - example : `[BE] Spring Data JDBC를 통한 데이터베이스 연동`
+- example : `[iOS] Main UI 구현`
+- example : `[BE,iOS] 공통 내용`
 
 ## Branch Convention
 
-`{branch header}/{issue number}/{short description}`
+`{developer type}/{branch header}/{issue number}/{short description}`
 
-- example : `feature/22/card`
+- example : `be/feature/1/card`
+- example : `ios/feature/2/card`
 
 ## Commit Convention
 
