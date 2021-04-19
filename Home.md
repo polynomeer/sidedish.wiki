@@ -5,5 +5,5 @@ Welcome to the Side Dish wiki!
 ## Index
 
 - [[Naming Conventions]]
-- [[Daily Development]]
+- [[개발일지]]
 - [[Meeting Minutes]]
