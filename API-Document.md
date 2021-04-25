@@ -9,13 +9,23 @@
 - Request
 
 ```http
-GET /api/categories
+GET /main
 ```
 
 - Response
 
 ```json
-
+[
+{"categoryId":17011000,
+"name":"풍성한 고기 반찬",
+"items": 
+[{"detailHash":2,"image":"https://cdn.bmf.kr/_data/product/H077F/f2a7b4df359c850b1a9eb57e17ddf6fc.jpg","alt":"[소중한식사] 경상도 한상차림","deliveryType":"새벽배송 전국택배","title":"[소중한식사] 경상도 한상차림","description":"경상도 명물 요리 세 가지를 한 상에!","normalPrice":39000,"salePrice":31200,"badge":"이벤트특가"}]},
+{"categoryId":17011100,
+"name":"바다향가득 반찬",
+"items":[{"detailHash":3,"image":"https://cdn.bmf.kr/_data/product/H9881/f2a7b4df359c850b1a9eb57e17ddf6fc.jpg","alt":"[소중한식사] 경상도 한상차림","deliveryType":"새벽배송 전국택배","title":"[소중한식사] 경상도 한상차림","description":"경상도 명물 요리 세 가지를 한 상에!","normalPrice":39000,"salePrice":31200,"badge":"이벤트특가"}]},
+{"categoryId":17011200,
+"name":"할인특가 세트 상상상",
+"items":[{"detailHash":1,"image":"https://cdn.bmf.kr/_data/product/H9881/f2a7b4df359c850b1a9eb57e17ddf6fc.jpg","alt":"[소중한식사] 경상도 한상차림","deliveryType":"새벽배송 전국택배","title":"[소중한식사] 경상도 한상차림","description":"경상도 명물 요리 세 가지를 한 상에!","normalPrice":39000,"salePrice":31200,"badge":"이벤트특가"}]}]
 ```
 
 ---
