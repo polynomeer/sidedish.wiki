@@ -25,7 +25,8 @@ GET /main
 "items":[{"detailHash":3,"image":"https://cdn.bmf.kr/_data/product/H9881/f2a7b4df359c850b1a9eb57e17ddf6fc.jpg","alt":"[소중한식사] 경상도 한상차림","deliveryType":"새벽배송 전국택배","title":"[소중한식사] 경상도 한상차림","description":"경상도 명물 요리 세 가지를 한 상에!","normalPrice":39000,"salePrice":31200,"badge":"이벤트특가"}]},
 {"categoryId":17011200,
 "name":"할인특가 세트 상상상",
-"items":[{"detailHash":1,"image":"https://cdn.bmf.kr/_data/product/H9881/f2a7b4df359c850b1a9eb57e17ddf6fc.jpg","alt":"[소중한식사] 경상도 한상차림","deliveryType":"새벽배송 전국택배","title":"[소중한식사] 경상도 한상차림","description":"경상도 명물 요리 세 가지를 한 상에!","normalPrice":39000,"salePrice":31200,"badge":"이벤트특가"}]}]
+"items":[{"detailHash":1,"image":"https://cdn.bmf.kr/_data/product/H9881/f2a7b4df359c850b1a9eb57e17ddf6fc.jpg","alt":"[소중한식사] 경상도 한상차림","deliveryType":"새벽배송 전국택배","title":"[소중한식사] 경상도 한상차림","description":"경상도 명물 요리 세 가지를 한 상에!","normalPrice":39000,"salePrice":31200,"badge":"이벤트특가"}]}
+]
 ```
 
 ---
@@ -39,13 +40,24 @@ GET /main
 - Request
 
 ```http
-GET /api/item/{columnId}
+GET /detail/{categoryId}/{hash}
 ```
 
 - Response
 
 ```json
-
+{
+    "detailHash":1,
+    "topImage":"https://cdn.bmf.kr/_data/product/HDF4C/954b78f9111bbef54ede9fdcdf1298d8.jpg",
+    "thumbImages":" [\"https://cdn.bmf.kr/_data/product/H9881/910a01a81c49cb75414edb759237501f.jpg\", 
+    \"https://cdn.bmf.kr/_data/product/H9881/910a01a81c49cb75414edb759237501f.jpg\"] ",
+    "productDescription":"경상도 명물 요리 세 가지를 한 상에!",
+    "point":312,
+    "deliveryInfo":"서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
+    "deliveryFee":"2,500원 (40,000원 이상 구매 시 무료)",
+    "prices":"39000",
+    "detailSection":"https://cdn.bmf.kr/_data/product/H9881/7fb1ddf1adeadc5410cecd79441f7b65.jpg"
+}
 ```
 
 - History의 create는 서버에서 모든 api가 호출될 때 마다 호출되도록 구현
