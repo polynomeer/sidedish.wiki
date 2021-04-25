@@ -60,6 +60,31 @@ GET /detail/{categoryId}/{hash}
 }
 ```
 
+## Order API
+
+### Order by POST
+
+- Description : 특정 아이템을 주문
+
+- Request
+
+```http
+POST /detail/{categoryId}/{hash}
+```
+- Request Body
+
+```json
+{
+    "orderCount" : int
+}
+```
+
+- Response
+
+```json
+no response body
+```
+
 - History의 create는 서버에서 모든 api가 호출될 때 마다 호출되도록 구현
 - History의 update/delete는 불가능하도록 구현
 ---
