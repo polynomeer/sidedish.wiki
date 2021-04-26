@@ -9,3 +9,4 @@ Welcome to the Side Dish wiki!
 - [[Meeting Minutes]]
 - [[API Document]]
 - [[Branch Strategy]]
+- [[DB Design]]
