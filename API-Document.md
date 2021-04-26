@@ -16,18 +16,71 @@ GET /main
 
 ```json
 [
-{"categoryId":17011000,
-"name":"풍성한 고기 반찬",
-"items": 
-[{"detailHash":2,"image":"https://cdn.bmf.kr/_data/product/H077F/f2a7b4df359c850b1a9eb57e17ddf6fc.jpg","alt":"[소중한식사] 경상도 한상차림","deliveryType":"새벽배송 전국택배","title":"[소중한식사] 경상도 한상차림","description":"경상도 명물 요리 세 가지를 한 상에!","normalPrice":39000,"salePrice":31200,"badge":"이벤트특가"}]},
-{"categoryId":17011100,
-"name":"바다향가득 반찬",
-"items":[{"detailHash":3,"image":"https://cdn.bmf.kr/_data/product/H9881/f2a7b4df359c850b1a9eb57e17ddf6fc.jpg","alt":"[소중한식사] 경상도 한상차림","deliveryType":"새벽배송 전국택배","title":"[소중한식사] 경상도 한상차림","description":"경상도 명물 요리 세 가지를 한 상에!","normalPrice":39000,"salePrice":31200,"badge":"이벤트특가"}]},
-{"categoryId":17011200,
-"name":"할인특가 세트 상상상",
-"items":[{"detailHash":1,"image":"https://cdn.bmf.kr/_data/product/H9881/f2a7b4df359c850b1a9eb57e17ddf6fc.jpg","alt":"[소중한식사] 경상도 한상차림","deliveryType":"새벽배송 전국택배","title":"[소중한식사] 경상도 한상차림","description":"경상도 명물 요리 세 가지를 한 상에!","normalPrice":39000,"salePrice":31200,"badge":"이벤트특가"}]}
-]
-```
+    {
+        "categoryId": 17011000,
+        "name": "풍성한 고기 반찬",
+        "items": [
+            {
+                "detailHash": "H9882",
+                "image": "https://cdn.bmf.kr/_data/product/H077F/f2a7b4df359c850b1a9eb57e17ddf6fc.jpg",
+                "alt": "[소중한식사] 경상도 한상차림",
+                "deliveryType": [
+                    "새벽배송 전국택배"
+                ],
+                "title": "[소중한식사] 경상도 한상차림",
+                "description": "경상도 명물 요리 세 가지를 한 상에!",
+                "normalPrice": 39000,
+                "salePrice": 31200,
+                "badge": [
+                    "이벤트특가"
+                ]
+            }
+        ]
+    },
+    {
+        "categoryId": 17011100,
+        "name": "바다향가득 반찬",
+        "items": [
+            {
+                "detailHash": "H9883",
+                "image": "https://cdn.bmf.kr/_data/product/H9881/f2a7b4df359c850b1a9eb57e17ddf6fc.jpg",
+                "alt": "[소중한식사] 경상도 한상차림",
+                "deliveryType": [
+                    "새벽배송 전국택배"
+                ],
+                "title": "[소중한식사] 경상도 한상차림",
+                "description": "경상도 명물 요리 세 가지를 한 상에!",
+                "normalPrice": 39000,
+                "salePrice": 31200,
+                "badge": [
+                    "론칭특가",
+                    " 이벤트특가"
+                ]
+            }
+        ]
+    },
+    {
+        "categoryId": 17011200,
+        "name": "할인특가 세트 상상상",
+        "items": [
+            {
+                "detailHash": "H9881",
+                "image": "https://cdn.bmf.kr/_data/product/H9881/f2a7b4df359c850b1a9eb57e17ddf6fc.jpg",
+                "alt": "[소중한식사] 경상도 한상차림",
+                "deliveryType": [
+                    "새벽배송 전국택배"
+                ],
+                "title": "[소중한식사] 경상도 한상차림",
+                "description": "경상도 명물 요리 세 가지를 한 상에!",
+                "normalPrice": 39000,
+                "salePrice": 31200,
+                "badge": [
+                    "이벤트특가"
+                ]
+            }
+        ]
+    }
+]```
 
 ---
 
@@ -47,16 +100,30 @@ GET /detail/{categoryId}/{hash}
 
 ```json
 {
-    "detailHash":1,
-    "topImage":"https://cdn.bmf.kr/_data/product/HDF4C/954b78f9111bbef54ede9fdcdf1298d8.jpg",
-    "thumbImages":" [\"https://cdn.bmf.kr/_data/product/H9881/910a01a81c49cb75414edb759237501f.jpg\", 
-    \"https://cdn.bmf.kr/_data/product/H9881/910a01a81c49cb75414edb759237501f.jpg\"] ",
-    "productDescription":"경상도 명물 요리 세 가지를 한 상에!",
-    "point":312,
-    "deliveryInfo":"서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
-    "deliveryFee":"2,500원 (40,000원 이상 구매 시 무료)",
-    "prices":"39000",
-    "detailSection":"https://cdn.bmf.kr/_data/product/H9881/7fb1ddf1adeadc5410cecd79441f7b65.jpg"
+    "detailHash": "H9881",
+    "topImage": "https://cdn.bmf.kr/_data/product/HDF4C/954b78f9111bbef54ede9fdcdf1298d8.jpg",
+    "thumbImages": [
+        "https://cdn.bmf.kr/_data/product/H9881/910a01a81c49cb75414edb759237501f.jpg",
+        " https://cdn.bmf.kr/_data/product/H9881/910a01a81c49cb75414edb759237501f.jpg"
+    ],
+    "productDescription": "경상도 명물 요리 세 가지를 한 상에!",
+    "point": 312,
+    "deliveryInfo": "서울 경기 새벽배송 / 전국택배 (제주 및 도서산간 불가) [화 · 수 · 목 · 금 · 토] 수령 가능한 상품입니다.",
+    "deliveryFee": "2,500원 (40,000원 이상 구매 시 무료)",
+    "prices": [
+        "39000"
+    ],
+    "detailSection": [
+        "http://public.codesquad.kr/jk/storeapp/data/detail/H602F/670e7deefe1d84a4f4e058655fbd4d7c.jpg",
+        " http://public.codesquad.kr/jk/storeapp/data/detail/H602F/1898cda038e92454395b8ffca8cd4393.jpg",
+        " http://public.codesquad.kr/jk/storeapp/data/detail/H602F/49516d302dad870fbdd75cf98a01eae4.jpg",
+        " http://public.codesquad.kr/jk/storeapp/data/detail/H602F/c1bb6fe4f72fcea27ea989ae48c61c86.jpg",
+        " http://public.codesquad.kr/jk/storeapp/data/detail/H602F/49afed8d3ec417b39ce8de456fc6661c.jpg",
+        " http://public.codesquad.kr/jk/storeapp/data/detail/H602F/e62762e63f3e12dc2857a065badf1eea.jpg",
+        " http://public.codesquad.kr/jk/storeapp/data/detail/H602F/31103ab946bff52b709ec6891e768c05.jpg",
+        "  http://public.codesquad.kr/jk/storeapp/data/detail/H602F/f84dc16f4f6d97661bd13d587a72d6b1.jpg",
+        " http://public.codesquad.kr/jk/storeapp/data/detail/H602F/fd3f49614f731a0610a5409c0deb3c60.jpg"
+    ]
 }
 ```
 
