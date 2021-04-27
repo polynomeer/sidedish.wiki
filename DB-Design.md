@@ -1,7 +1,6 @@
 # DataBase ERD
 
-![sidedish_ERD](https://user-images.githubusercontent.com/62940574/116097497-27c6e580-a6e5-11eb-8134-794c0a2236e5.png)
-
+![team07 ERD](https://user-images.githubusercontent.com/61966527/116196521-9603ba80-a76e-11eb-8996-5e7ad4d79588.png)
 # DataBase Schema
 
 ```sql
