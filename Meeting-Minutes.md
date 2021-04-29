@@ -49,13 +49,9 @@ API를 통해 주고받는 데이터(JSON)의 종류와 URL설계에 관하여 �
 ## 2021-04-27
 ## 2021-04-28
 ## 2021-04-29
-## 2021-04-30
+- `normalPrice`에 값이없고 `salePrice`에만 값이 있는것이 기본값
 
-## 2021-05-03
-## 2021-05-04
-## 2021-05-05
-## 2021-05-06
-## 2021-05-07
+## 2021-04-30
 
 ## References
 - https://www.wildapricot.com/blog/how-to-write-meeting-minutes
